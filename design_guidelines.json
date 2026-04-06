@@ -1,0 +1,82 @@
+{
+  "theme": "Light & Dark Mode",
+  "archetype": "Archetype 1 (Organic & Earthy)",
+  "typography": {
+    "headings": "Manrope",
+    "body": "IBM Plex Sans",
+    "scales": {
+      "h1": "text-4xl tracking-tight sm:text-5xl lg:text-5xl",
+      "h2": "text-2xl tracking-tight sm:text-3xl",
+      "h3": "text-xl sm:text-2xl",
+      "h4": "text-lg sm:text-xl",
+      "body": "text-base leading-relaxed",
+      "small": "text-sm",
+      "overline": "text-xs tracking-[0.2em] uppercase"
+    }
+  },
+  "colors": {
+    "light": {
+      "background": "#F7F8F6",
+      "surface": "#FFFFFF",
+      "text_primary": "#1A1D1A",
+      "text_secondary": "#5C665D",
+      "border": "#E2E5E0",
+      "accent_income": "#2E7D32",
+      "accent_expense": "#C62828",
+      "accent_brand": "#3E5743",
+      "chart_colors": [
+        "#3E5743",
+        "#A3B19B",
+        "#D1C7B7",
+        "#8D6E63",
+        "#D4E1C9"
+      ]
+    },
+    "dark": {
+      "background": "#111412",
+      "surface": "#1A1E1B",
+      "text_primary": "#F7F8F6",
+      "text_secondary": "#A3B19B",
+      "border": "#2C352E",
+      "accent_income": "#4CAF50",
+      "accent_expense": "#EF5350",
+      "accent_brand": "#D4E1C9",
+      "chart_colors": [
+        "#D4E1C9",
+        "#8D9A85",
+        "#5C665D",
+        "#BCAAA4",
+        "#3E5743"
+      ]
+    }
+  },
+  "layout": {
+    "spacing": "Generous (p-6, p-8 for cards)",
+    "grid": "Bento Grid (Control Room Mode) with gap-6 for tight widget spacing",
+    "borderRadius": "rounded-xl for cards, rounded-full for avatars/buttons",
+    "shadows": "shadow-sm with 1px solid border (border-border/40)"
+  },
+  "components": {
+    "cards": "Flat background, 1px subtle border. Hover: Slight lift (-translate-y-1) and shadow-md.",
+    "buttons": "Primary brand color with high-contrast text. Accessible hover states.",
+    "charts": "Recharts with transparent backgrounds, using chart_colors palette.",
+    "inputs": "Shadcn UI base customized to match border-radius and focus rings (focus:ring-brand).",
+    "tables": "Clean, left-aligned, spacious rows. No vertical borders."
+  },
+  "animations": {
+    "hover": "transition-transform duration-200 ease-out",
+    "entrance": "framer-motion fade-in and slide-up (y: 20 -> 0) with stagger"
+  },
+  "media": {
+    "avatar": "https://images.unsplash.com/photo-1560250097-0b93528c311a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHwxfHxwb3J0cmFpdCUyMHByb2Zlc3Npb25hbHxlbnwwfHx8fDE3NzU0NzgwNjB8MA&ixlib=rb-4.1.0&q=85"
+  },
+  "instructions_to_main_agent": [
+    "Use Context API for state management containing transactions, user role (Viewer/Admin), and theme.",
+    "Implement Recharts for Balance Trend (Area or Line) and Spending Breakdown (Donut).",
+    "Enable dark mode toggling, utilizing the color variables defined.",
+    "Data export should allow downloading CSV/JSON of transactions.",
+    "Admin role allows adding/editing transactions via Shadcn forms/dialogs.",
+    "Local storage must persist transactions, role, and theme.",
+    "All interactive elements MUST have data-testid attributes."
+  ]
+}
